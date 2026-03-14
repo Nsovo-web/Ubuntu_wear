@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UBUNTUFIT — South African Fashion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="announcement-bar">
+  <span>🇿🇦 Free delivery on orders over R500 &nbsp;|&nbsp; 100% South African Brands &nbsp;|&nbsp; Easy returns within 30 days</span>
+</div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="header-inner">
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <a href="#" class="logo">UBUNTU<span>FIT</span></a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#new">New In</a>
+      <a href="#women">Women</a>
+      <a href="#men">Men</a>
+      <a href="#sale">Sale 🔥</a>
+      <a href="#brands">Brands</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchBtn" aria-label="Search">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <button class="icon-btn" aria-label="Wishlist">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </button>
+      <button class="icon-btn cart-icon-btn" id="cartBtn" aria-label="Cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Search Bar -->
+  <div class="search-bar" id="searchBar">
+    <input type="text" placeholder="Search SA brands, styles, trends…" id="searchInput" />
+    <button id="searchClose">✕</button>
+  </div>
+</header>
+
+<!-- MOBILE NAV OVERLAY -->
+<div class="mobile-nav-overlay" id="mobileNavOverlay">
+  <div class="mobile-nav">
+    <button class="mobile-nav-close" id="mobileNavClose">✕</button>
+    <a href="#new">New In</a>
+    <a href="#women">Women</a>
+    <a href="#men">Men</a>
+    <a href="#sale">Sale 🔥</a>
+    <a href="#brands">Brands</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-slide active" style="background: linear-gradient(135deg, #2C1A0E 0%, #8B3A1C 50%, #C4532A 100%);">
+    <div class="hero-content">
+      <p class="hero-eyebrow">New Season Collection</p>
+      <h1 class="hero-title">Wear<br/><em>Ubuntu</em></h1>
+      <p class="hero-sub">Discover bold, authentic fashion from South Africa's most loved brands. From Joburg streets to Cape Town sunsets.</p>
+      <div class="hero-ctas">
+        <a href="#women" class="btn-primary">Shop Women</a>
+        <a href="#men" class="btn-outline">Shop Men</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-pattern"></div>
+      <div class="hero-badge">SA PRIDE</div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE BRANDS -->
+<div class="brand-marquee">
+  <div class="marquee-track">
+    <span>Woolworths</span><span>·</span>
+    <span>Mr Price</span><span>·</span>
+    <span>Superbalist</span><span>·</span>
+    <span>Truworths</span><span>·</span>
+    <span>Edgars</span><span>·</span>
+    <span>Exact!</span><span>·</span>
+    <span>LTD</span><span>·</span>
+    <span>Jet Fashion</span><span>·</span>
+    <span>Cotton On SA</span><span>·</span>
+    <span>Woolworths</span><span>·</span>
+    <span>Mr Price</span><span>·</span>
+    <span>Superbalist</span><span>·</span>
+    <span>Truworths</span><span>·</span>
+    <span>Edgars</span><span>·</span>
+    <span>Exact!</span><span>·</span>
+    <span>LTD</span><span>·</span>
+    <span>Jet Fashion</span><span>·</span>
+    <span>Cotton On SA</span><span>·</span>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<section class="categories-section" id="categories">
+  <div class="container">
+    <h2 class="section-title">Shop by Category</h2>
+    <div class="categories-grid">
+      <div class="category-card cat-women" onclick="filterCategory('Women')">
+        <div class="cat-overlay"></div>
+        <div class="cat-content">
+          <span class="cat-label">Women</span>
+          <span class="cat-count">1,240+ styles</span>
+        </div>
+      </div>
+      <div class="category-card cat-men" onclick="filterCategory('Men')">
+        <div class="cat-overlay"></div>
+        <div class="cat-content">
+          <span class="cat-label">Men</span>
+          <span class="cat-count">890+ styles</span>
+        </div>
+      </div>
+      <div class="category-card cat-dress" onclick="filterCategory('Dresses')">
+        <div class="cat-overlay"></div>
+        <div class="cat-content">
+          <span class="cat-label">Dresses</span>
+          <span class="cat-count">340+ styles</span>
+        </div>
+      </div>
+      <div class="category-card cat-sale" onclick="filterCategory('Sale')">
+        <div class="cat-overlay"></div>
+        <div class="cat-content">
+          <span class="cat-label">Sale</span>
+          <span class="cat-count">Up to 60% off</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEW IN -->
+<section class="products-section" id="new">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">New In <span class="badge-new">NEW</span></h2>
+      <div class="filter-chips" id="filterChips">
+        <button class="chip active" onclick="setFilter('All', this)">All</button>
+        <button class="chip" onclick="setFilter('Women', this)">Women</button>
+        <button class="chip" onclick="setFilter('Men', this)">Men</button>
+        <button class="chip" onclick="setFilter('Dresses', this)">Dresses</button>
+        <button class="chip" onclick="setFilter('Tops', this)">Tops</button>
+        <button class="chip" onclick="setFilter('Bottoms', this)">Bottoms</button>
+        <button class="chip" onclick="setFilter('Sale', this)">Sale 🔥</button>
+      </div>
+    </div>
+
+    <div class="sort-bar">
+      <span id="productCount">Showing 24 products</span>
+      <select id="sortSelect" onchange="sortProducts(this.value)">
+        <option value="featured">Featured</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+        <option value="newest">Newest First</option>
+        <option value="rating">Best Rated</option>
+      </select>
+    </div>
+
+    <div class="products-grid" id="productsGrid">
+      <!-- Products injected by JS -->
+    </div>
+
+    <div class="load-more-wrap">
+      <button class="btn-outline load-more" onclick="loadMore()">Load More</button>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS SPOTLIGHT -->
+<section class="brands-section" id="brands">
+  <div class="container">
+    <h2 class="section-title">Our Brands</h2>
+    <div class="brands-grid">
+      <div class="brand-card" onclick="filterBrand('Woolworths')">
+        <div class="brand-logo">W</div>
+        <h3>Woolworths</h3>
+        <p>Premium quality, sustainably made</p>
+      </div>
+      <div class="brand-card" onclick="filterBrand('Mr Price')">
+        <div class="brand-logo" style="background:#E63946">MRP</div>
+        <h3>Mr Price</h3>
+        <p>Trendy fashion at great prices</p>
+      </div>
+      <div class="brand-card" onclick="filterBrand('Superbalist')">
+        <div class="brand-logo" style="background:#2B2D42">SB</div>
+        <h3>Superbalist</h3>
+        <p>Curated contemporary SA fashion</p>
+      </div>
+      <div class="brand-card" onclick="filterBrand('Truworths')">
+        <div class="brand-logo" style="background:#6D4C41">TW</div>
+        <h3>Truworths</h3>
+        <p>Sophisticated, on-trend styles</p>
+      </div>
+      <div class="brand-card" onclick="filterBrand('Edgars')">
+        <div class="brand-logo" style="background:#C4532A">ED</div>
+        <h3>Edgars</h3>
+        <p>Fashion for every occasion</p>
+      </div>
+      <div class="brand-card" onclick="filterBrand('Jet Fashion')">
+        <div class="brand-logo" style="background:#457B9D">JET</div>
+        <h3>Jet Fashion</h3>
+        <p>Affordable everyday essentials</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROMO BANNER -->
+<section class="promo-banner">
+  <div class="promo-content">
+    <p class="promo-eyebrow">Limited Time</p>
+    <h2>Mid-Season<br/>Sale — Up to<br/><span>60% OFF</span></h2>
+    <a href="#" onclick="setFilter('Sale', document.querySelector('.chip:last-child'))" class="btn-primary">Shop the Sale</a>
+  </div>
+  <div class="promo-pattern"></div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section">
+  <div class="container">
+    <div class="newsletter-inner">
+      <div class="newsletter-text">
+        <h3>Stay in the loop</h3>
+        <p>Get the latest drops, exclusive deals, and SA fashion news straight to your inbox.</p>
+      </div>
+      <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+        <input type="email" placeholder="your@email.com" required />
+        <button type="submit" class="btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo logo-footer">UBUNTU<span>FIT</span></a>
+        <p>Proudly South African fashion marketplace. Celebrating local brands, local talent, local style.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Twitter">TW</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="TikTok">TK</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="#">Women's Fashion</a>
+        <a href="#">Men's Fashion</a>
+        <a href="#">New Arrivals</a>
+        <a href="#">Sale Items</a>
+        <a href="#">All Brands</a>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <a href="#">Size Guide</a>
+        <a href="#">Delivery Info</a>
+        <a href="#">Returns & Refunds</a>
+        <a href="#">Track My Order</a>
+        <a href="#">Contact Us</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#">About Us</a>
+        <a href="#">Careers</a>
+        <a href="#">Press</a>
+        <a href="#">Sell With Us</a>
+        <a href="#">Sustainability</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 UbuntuFit. All rights reserved. Made with ❤️ in South Africa.</p>
+      <div class="payment-icons">
+        <span>Visa</span><span>Mastercard</span><span>PayFast</span><span>SnapScan</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- CART DRAWER -->
+<div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <h3>Your Cart <span id="cartItemCount">(0)</span></h3>
+    <button onclick="toggleCart()" class="cart-close">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <div class="cart-empty">
+      <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <p>Your cart is empty</p>
+      <button class="btn-primary" onclick="toggleCart()">Start Shopping</button>
+    </div>
+  </div>
+  <div class="cart-footer" id="cartFooter" style="display:none">
+    <div class="cart-subtotal">
+      <span>Subtotal</span>
+      <span id="cartTotal">R0</span>
+    </div>
+    <p class="cart-shipping-note">Free delivery on orders over R500</p>
+    <button class="btn-primary cart-checkout">Proceed to Checkout</button>
+    <button class="btn-outline" onclick="toggleCart()">Continue Shopping</button>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- PRODUCT MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal()"></div>
+<div class="product-modal" id="productModal">
+  <button class="modal-close" onclick="closeModal()">✕</button>
+  <div class="modal-content" id="modalContent"></div>
+</div>
+
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
